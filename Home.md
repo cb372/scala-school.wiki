@@ -11,4 +11,4 @@ Feel free to add your own. I'll pick topics from here in an arbitrary order.
 * Writing sbt plugins
 * Macros
 * Cake pattern
-* Abstract member types
+* ~~Abstract member types~~
