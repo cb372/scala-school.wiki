@@ -13,3 +13,4 @@ Feel free to add your own. I'll pick topics from here in an arbitrary order.
 * ~~Cake pattern~~
 * ~~Abstract member types~~
 * ~~Stackable traits~~
+* Parsing JSON
